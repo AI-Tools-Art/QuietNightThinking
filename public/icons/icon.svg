@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#000000"/>
+  <!-- Centered optical framing (~1.06x) matching monochrome iOS Home Screen style -->
+  <g transform="translate(256 259) scale(1.06) translate(-256 -256)">
+    <!-- Bright Full Moon (明月) -->
+    <circle cx="256" cy="202" r="126" fill="#ffffff"/>
+
+    <!-- Left drifting Tang cloud wisp (black cutout halo + white cloud) -->
+    <path d="M 92 232 H 184 A 18 18 0 0 0 184 196 H 170 A 26 26 0 0 0 122 196 H 92 A 18 18 0 0 0 92 232 Z"
+          fill="#000000" stroke="#000000" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M 92 232 H 184 A 18 18 0 0 0 184 196 H 170 A 26 26 0 0 0 122 196 H 92 A 18 18 0 0 0 92 232 Z"
+          fill="#ffffff"/>
+
+    <!-- Right flowing Tang auspicious cloud (祥云) across lower-right moon -->
+    <path d="M 204 316 H 416 A 21 21 0 0 0 416 274 H 386 A 32 32 0 0 0 330 256 A 44 44 0 0 0 248 270 H 204 A 23 23 0 0 0 204 316 Z"
+          fill="#000000" stroke="#000000" stroke-width="26" stroke-linejoin="round"/>
+    <path d="M 204 316 H 416 A 21 21 0 0 0 416 274 H 386 A 32 32 0 0 0 330 256 A 44 44 0 0 0 248 270 H 204 A 23 23 0 0 0 204 316 Z"
+          fill="#ffffff"/>
+
+    <!-- Upper-left 4-pointed star -->
+    <path fill="#ffffff" d="M 104 88 Q 108 116 136 120 Q 108 124 104 152 Q 100 124 72 120 Q 100 116 104 88 Z"/>
+
+    <!-- Upper-right 4-pointed star -->
+    <path fill="#ffffff" d="M 408 108 Q 411 130 433 133 Q 411 136 408 158 Q 405 136 383 133 Q 405 130 408 108 Z"/>
+
+    <!-- Serene moonlight / frost reflection ripples (床前明月光，疑是地上霜) -->
+    <rect x="130" y="348" width="252" height="20" rx="10" fill="#ffffff"/>
+    <rect x="172" y="382" width="168" height="18" rx="9" fill="#ffffff"/>
+    <rect x="212" y="414" width="88" height="16" rx="8" fill="#ffffff"/>
+  </g>
+</svg>
