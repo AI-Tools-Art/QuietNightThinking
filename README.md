@@ -8,6 +8,8 @@ An offline-first Three.js 3D cinematic audiovisual recitation of Li Bai's Tang p
 
 ## 中文
 
+**在线访问：** https://ai-tools-art.github.io/QuietNightThinking/
+
 ### 功能特色
 
 1. **盛唐沉浸式三维场景**
@@ -48,19 +50,21 @@ An offline-first Three.js 3D cinematic audiovisual recitation of Li Bai's Tang p
 
 项目已配置相对路径构建与 GitHub Actions 自动部署工作流（[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)）：
 
-1. 在 GitHub 上创建仓库并推送到 `main` 或 `master` 分支：
+1. 在 GitHub 上创建仓库并推送到 `main` 分支：
    ```bash
-   git remote add origin git@github.com:<username>/QuietNightThinking.git
-   git push -u origin master
+   git remote add origin git@github.com:AI-Tools-Art/QuietNightThinking.git
+   git push -u origin main
    ```
 2. 进入 GitHub 仓库设置：
    **Settings → Pages → Build and deployment → Source 选择 "GitHub Actions"**。
 3. GitHub Actions 将自动执行测试、构建并发布至 GitHub Pages：
-   `https://<username>.github.io/QuietNightThinking/`
+   `https://ai-tools-art.github.io/QuietNightThinking/`
 
 ---
 
 ## English
+
+**Live:** https://ai-tools-art.github.io/QuietNightThinking/
 
 ### Features
 
@@ -80,6 +84,6 @@ An offline-first Three.js 3D cinematic audiovisual recitation of Li Bai's Tang p
 
 ### Deploy to GitHub Pages
 
-1. Push to `main` or `master` on GitHub.
+1. Push to `main` on GitHub.
 2. In the repository settings, set **Settings → Pages → Build and deployment → Source = GitHub Actions** once.
 3. The workflow in `.github/workflows/deploy.yml` will automatically build and deploy the app.
